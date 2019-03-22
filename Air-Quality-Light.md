@@ -34,8 +34,9 @@ Select the city you want to monitor the air quality for.
 
 <img src="https://i.imgur.com/IMjYb3T.png" />
 
-*** IMPORTANT ***
-If you want to change the color of your LIFX bulb, you must set the _Color_ field to _Custom, see Advanced_. This allows our IFTTT trigger to override the bulbs color.
+
+**important** If you want to change the color of your LIFX bulb, you must set the _Color_ field to _Custom, see Advanced_. This allows our IFTTT trigger to override the bulbs color.
+
 
 <img src="https://i.imgur.com/K2vIYgt.png" />
 
